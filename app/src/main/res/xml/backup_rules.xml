@@ -1,0 +1,6 @@
+<!-- The API key is encrypted with a key that never leaves the phone, and file links don't work on another phone. -->
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="file" path="." />
+    <exclude domain="external" path="." />
+</full-backup-content>

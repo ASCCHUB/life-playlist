@@ -1,0 +1,11 @@
+<!-- Playlist lines (white) beside a download arrow and tray (red). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5.5" android:strokeLineCap="round"
+        android:pathData="M35,39 H46 M35,49 H46 M35,59 H46" />
+    <path android:strokeColor="#E11D2E" android:strokeWidth="7" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M66,37 V59 M57,51 L66,60 L75,51" />
+    <path android:strokeColor="#E11D2E" android:strokeWidth="6" android:strokeLineCap="round"
+        android:pathData="M42,73 H66" />
+</vector>
