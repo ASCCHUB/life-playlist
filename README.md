@@ -17,7 +17,7 @@ Removing that would break YouTube's terms and is likely to get the app removed f
 
 ## Build the APK
 
-**Status:** the source has not yet had a full Android build. The first build may need small fixes.
+**Status:** the app builds and its automated tests pass. It has not yet been checked on a phone.
 
 ### With GitHub (nothing to install)
 
